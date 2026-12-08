@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sean Forbes | Cybersecurity</title>
+<meta name="description" content="Sean Forbes, Cybersecurity Analytics and Operations student at Penn State.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#3fb950;--link:#58a6ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:rgba(13,17,23,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.logo{font-family:"JetBrains Mono",monospace;color:var(--text);font-weight:500}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);font-size:14px}
+header{padding:80px 0 56px}
+.mono{font-family:"JetBrains Mono",monospace;color:var(--accent);margin:0 0 8px}
+h1{font-size:44px;line-height:1.1;margin:0 0 14px}
+.tag{color:var(--muted);font-size:18px;max-width:620px;margin:0 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-weight:500;font-size:14px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#0d1117}
+.btn:hover{text-decoration:none;border-color:var(--muted)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 20px}
+h2::before{content:"# ";color:var(--accent);font-family:"JetBrains Mono",monospace}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+.item h3{margin:0;font-size:17px}
+.meta{color:var(--muted);font-size:14px;margin:2px 0 8px}
+.item p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid .item{margin:0;display:flex;flex-direction:column}
+.stack{color:var(--muted);font-size:13px;font-family:"JetBrains Mono",monospace;margin-top:auto!important;padding-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+.chip.wip{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
+@media(max-width:600px){h1{font-size:34px}nav ul{gap:12px}nav ul li:nth-child(n+4){display:none}header{padding:56px 0 40px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#top" class="logo">sean<span>@</span>forbes</a>
+<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<div class="wrap">
+<header id="top">
+<p class="mono">&gt; whoami</p>
+<h1>Sean Forbes</h1>
+<p class="tag">Cybersecurity Analytics &amp; Operations student at Penn State, focused on testing systems, finding vulnerabilities and fixing them.</p>
+<div class="btns">
+<a class="btn primary" href="https://www.linkedin.com/in/sean-forbes28/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/seanrforbes" target="_blank" rel="noopener">GitHub</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I'm a junior at The Pennsylvania State University majoring in Cybersecurity Analytics and Operations, with minors in Information Sciences &amp; Technology and Security &amp; Risk Analysis. My internship at CBTech Support gave me hands-on IT experience, and now I'm focused on the security side. I'm a member of Penn State's Cybersecurity Consulting Club, and I'm looking for a Summer 2027 cybersecurity internship.</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="item"><h3>IT / Cybersecurity Intern</h3><p class="meta">CBTech Support &middot; Summer 2026</p><p>Supported day-to-day IT operations for clients, including troubleshooting, user support and system maintenance, with exposure to security practices.</p></div>
+<div class="item"><h3>Member</h3><p class="meta">Penn State Cybersecurity Consulting Club</p><p>Work with other students on security consulting cases and learn how risk is assessed and explained to clients.</p></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="item"><h3><a href="https://github.com/seanrforbes/storefront-web-app" target="_blank" rel="noopener">Online Storefront</a></h3><p class="meta">IST 256 &middot; Team project</p><p>Full-stack store with shopper accounts, cart, billing, shipping and returns. I built the shopper API routes and fixed data-model bugs.</p><p class="stack">Node.js &middot; Express &middot; MongoDB</p></div>
+<div class="item"><h3>Penetration Testing Labs</h3><p class="meta">Coursework</p><p>Used Kali Linux and Metasploit to find and exploit vulnerabilities in Metasploitable and Ubuntu machines in VirtualBox. Write-ups coming soon.</p><p class="stack">Kali &middot; Metasploit &middot; VirtualBox</p></div>
+<div class="item"><h3>Spatial Risk Analysis</h3><p class="meta">SRA 468</p><p>Used GIS tools to map and analyze risk, layering spatial data to find where hazards and vulnerable populations overlap.</p><p class="stack">GIS &middot; Risk Analysis</p></div>
+<div class="item"><h3>VPN Setup Guide</h3><p class="meta">ENGL 202C</p><p>Wrote a step-by-step guide for installing and setting up Proton VPN, written for non-technical users.</p><p class="stack">Technical Writing &middot; Privacy</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Certifications</h2>
+<div class="chips">
+<span class="chip wip">CompTIA Security+ (in progress)</span>
+<span class="chip">Kali Linux</span><span class="chip">Metasploit</span><span class="chip">VirtualBox</span>
+<span class="chip">Network Security</span><span class="chip">IT Support &amp; Troubleshooting</span><span class="chip">Risk Analysis</span>
+<span class="chip">GIS</span><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">Technical Writing</span>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>The best way to reach me is on LinkedIn.</p>
+<div class="btns">
+<a class="btn primary" href="https://www.linkedin.com/in/sean-forbes28/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+<a class="btn" href="https://github.com/seanrforbes" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">&copy; 2026 Sean Forbes</div></footer>
+</body>
+</html>
